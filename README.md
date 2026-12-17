@@ -21,6 +21,7 @@ A Nim library for resolving XDG Base Directory paths, parsing XDG user directori
 - [Implementation Notes](#implementation-notes)
 - [Roadmap](#roadmap)
 - [Testing](#testing)
+- [Changelog](CHANGELOG.md)
 - [References](#references)
 - [License](#license)
 
