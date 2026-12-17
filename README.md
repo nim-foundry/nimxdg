@@ -1,5 +1,7 @@
 # xdg
 
+<img src="https://raw.githubusercontent.com/nim-foundry/nimxdg/wip/assets/logo/nimxdg-logo.png" width="200" align="right" alt="xdg logo">
+
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Nim Version](https://img.shields.io/badge/nim-2.0%2B-orange.svg)](https://nim-lang.org)
 
